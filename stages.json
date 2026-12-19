@@ -1,0 +1,154 @@
+{
+  "sequenceDir": "/workspace/vierra-frames/desktop_v2",
+  "totalFrames": 200,
+  "width": 1600,
+  "height": 900,
+  "format": "webp",
+  "filePattern": "frame_{index:03d}.webp",
+  "stages": [
+    {
+      "number": "01",
+      "id": "parcel-alta-survey",
+      "title": "Parcel Acquisition & ALTA/NSPS Survey",
+      "shortLabel": "Parcel & ALTA Survey",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_00a_raw_parcel.png",
+      "startFrame": 0,
+      "endFrame": 24,
+      "startProgress": 0,
+      "endProgress": 0.125,
+      "caption": "Every repositioning or ground-up mandate starts with verified site control—establishing legal boundaries, title encumbrances, topography, and Phase I environmental baselines before capital is committed.",
+      "callouts": [
+        "ALTA/NSPS Boundary & Topo",
+        "Title & Easement Audit",
+        "Phase I ESA Baseline",
+        "Highest & Best Use Study"
+      ]
+    },
+    {
+      "number": "02",
+      "id": "zoning-site-plan",
+      "title": "Zoning Envelope, FAR Massing & Site Plan",
+      "shortLabel": "Site Plan & FAR Massing",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_00b_site_plan.png",
+      "startFrame": 25,
+      "endFrame": 49,
+      "startProgress": 0.125,
+      "endProgress": 0.25,
+      "caption": "Architectural programming translates municipal zoning into buildable density—locking setback envelopes, maximum FAR massing, ingress/egress circulation, parking ratios, and subterranean utility tie-ins.",
+      "callouts": [
+        "FAR & Setback Envelope",
+        "Ingress/Egress Circulation",
+        "Parking & Loading Layout",
+        "Entitlement & Plan Check"
+      ]
+    },
+    {
+      "number": "03",
+      "id": "civil-grading-utilities",
+      "title": "Civil Grading, Stormwater & Utilities",
+      "shortLabel": "Civil & Utility Prep",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_00c_grading_utilities.png",
+      "startFrame": 50,
+      "endFrame": 74,
+      "startProgress": 0.25,
+      "endProgress": 0.375,
+      "caption": "Horizontal infrastructure de-risks the vertical schedule—balancing cut-and-fill earthwork, setting drainage contours, and trenching stormwater culverts, domestic water, sewer, and primary power conduits.",
+      "callouts": [
+        "Cut-and-Fill Earthwork",
+        "Stormwater Detention & Culverts",
+        "Wet & Dry Utility Tie-Ins",
+        "SWPPP & Erosion Control"
+      ]
+    },
+    {
+      "number": "04",
+      "id": "geotech-foundation",
+      "title": "Geotechnical & Foundation Systems",
+      "shortLabel": "Geotech & Foundations",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_01_site.png",
+      "startFrame": 75,
+      "endFrame": 99,
+      "startProgress": 0.375,
+      "endProgress": 0.5,
+      "caption": "Subsurface engineering anchors structural load paths—validating soil bearing capacity, excavating the structural mat, and pouring reinforced concrete piers, grade beams, and seismic starter cages.",
+      "callouts": [
+        "Geotechnical Soil Bearing",
+        "Drilled Piers & Grade Beams",
+        "Seismic Rebar & Footings",
+        "Special Inspection Sign-Off"
+      ]
+    },
+    {
+      "number": "05",
+      "id": "structural-steel-core",
+      "title": "Structural Steel Core & Vertical Shell",
+      "shortLabel": "Steel Core & Shell",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_02_structure.png",
+      "startFrame": 100,
+      "endFrame": 124,
+      "startProgress": 0.5,
+      "endProgress": 0.625,
+      "caption": "Vertical erection establishes the asset's rentable floorplate geometry—rising cast-in-place elevator cores, wide-flange steel framing, composite floor decks, and column-free leasing spans.",
+      "callouts": [
+        "Cast-in-Place Concrete Core",
+        "Structural Steel Framing",
+        "Composite Floor Decks",
+        "Owner-Side Draw & Schedule Audit"
+      ]
+    },
+    {
+      "number": "06",
+      "id": "envelope-building-systems",
+      "title": "Architectural Envelope & Building Systems",
+      "shortLabel": "Envelope & MEP",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_03_facade.png",
+      "startFrame": 125,
+      "endFrame": 149,
+      "startProgress": 0.625,
+      "endProgress": 0.75,
+      "caption": "High-performance enclosure and MEP commissioning drive long-term operating efficiency—combining architectural concrete fins, thermally broken curtain-wall glazing, and integrated HVAC and life-safety systems.",
+      "callouts": [
+        "Curtain-Wall Glazing & Fins",
+        "MEP & HVAC Commissioning",
+        "Title 24 Energy Envelope",
+        "Substantial Completion QA"
+      ]
+    },
+    {
+      "number": "07",
+      "id": "underwriting-digital-twin",
+      "title": "Asset Underwriting & Digital Twin Modeling",
+      "shortLabel": "Underwriting & Digital Twin",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_04_digital_twin.png",
+      "startFrame": 150,
+      "endFrame": 174,
+      "startProgress": 0.75,
+      "endProgress": 0.875,
+      "caption": "Physical space is mapped directly to institutional financial performance—stress-testing rentable square footage, OpEx recoveries, debt service coverage, and capital stack durability before lease-up.",
+      "callouts": [
+        "BOMA Rentable Area Audit",
+        "NOI & OpEx Recovery Model",
+        "Capital Stack & DSCR Stress Test",
+        "Repositioning CapEx Telemetry"
+      ]
+    },
+    {
+      "number": "08",
+      "id": "stabilized-operations",
+      "title": "Stabilized Operations & Capital Yield",
+      "shortLabel": "Stabilized Asset",
+      "keyframe": "/workspace/vierra-frames/keyframes/stage_05_stabilized.png",
+      "startFrame": 175,
+      "endFrame": 199,
+      "startProgress": 0.875,
+      "endProgress": 1,
+      "caption": "Disciplined owner-side execution converts raw urban land into a durable, income-producing commercial asset—positioned for institutional tenant credit, permanent refinancing, or long-term generational hold.",
+      "callouts": [
+        "Stabilized Occupancy & WALT",
+        "Institutional Tenant Credit",
+        "Permanent Takeout Readiness",
+        "Ongoing Asset Management"
+      ]
+    }
+  ]
+}
